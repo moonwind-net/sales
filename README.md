@@ -215,3 +215,11 @@ MIT License
 ## 联系方式
 
 如有问题或建议，请通过项目 issue 提出。
+
+## 日本語
+
+このプロジェクトは、Vue3 をフロントエンド、Flask をバックエンド、PostgreSQL をデータベースとして使用するサンプルの EC システムです。主な機能はユーザー認証、商品検索、カート管理、注文処理、および注文履歴の表示です。Docker と Docker Compose を使用してローカル環境で簡単に立ち上げられます。開発時は Node.js と Python の仮想環境を使用してください。
+
+## English
+
+This project is a sample e-commerce system using Vue 3 for the frontend, Flask for the backend, and PostgreSQL for data storage. Key features include user authentication, product browsing and search, cart management, order processing, and order history. It can be easily started with Docker and Docker Compose. For local development, use Node.js for the frontend and a Python virtual environment for the backend.
